@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة nemo_text_processing للغة APL
 
 مكتبة nemo_text_processing للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nemo_text_processing`.
